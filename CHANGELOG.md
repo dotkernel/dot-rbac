@@ -2,7 +2,7 @@
 
 The dates of releases 2.0.0 to 4.2.1 are the dates of the tagged commits.
 
-## 5.0.0 - TBD
+## 5.0.0 - 2026-12-08
 
 ### Changed
 
