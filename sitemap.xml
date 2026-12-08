@@ -44,4 +44,28 @@
          <loc>https://docs.dotkernel.org/dot-rbac/v4/usage/</loc>
          <lastmod>2026-12-08</lastmod>
     </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-rbac/v5/configuration/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-rbac/v5/customization/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-rbac/v5/installation/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-rbac/v5/overview/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-rbac/v5/upgrading/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-rbac/v5/usage/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
 </urlset>
